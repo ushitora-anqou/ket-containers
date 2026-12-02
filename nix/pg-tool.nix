@@ -4,7 +4,7 @@
   callPackage,
   dockerTools,
   iana-etc,
-  postgresql_18,
+  postgresql_19,
   runtimeShell,
   trickle,
   zstd,
@@ -18,7 +18,7 @@ dockerTools.buildLayeredImage {
   contents = [
     busybox
     iana-etc
-    postgresql_18
+    postgresql_19
 
     (callPackage ./pause.nix {})
   ];
