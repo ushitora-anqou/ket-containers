@@ -13,7 +13,7 @@
 }:
 dockerTools.buildLayeredImage {
   name = "ghcr.io/ushitora-anqou/ket-pvc-backup";
-  tag = "0.1.4";
+  tag = "0.1.5";
   created = "now";
   extraCommands = "mkdir -m 1777 tmp";
   contents = [
