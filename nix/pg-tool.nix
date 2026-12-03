@@ -12,7 +12,7 @@
 }:
 dockerTools.buildLayeredImage {
   name = "ghcr.io/ushitora-anqou/ket-pg-tool";
-  tag = "0.1.5";
+  tag = "0.1.6";
   created = "now";
   extraCommands = "mkdir -m 1777 tmp";
   contents = [
