@@ -16,9 +16,12 @@ dockerTools.buildLayeredImage {
   created = "now";
   extraCommands = "mkdir -m 1777 tmp";
   contents = [
+    backblaze-b2
     busybox
     iana-etc
     postgresql_19
+    trickle
+    zstd
 
     (callPackage ./pause.nix {})
   ];
